@@ -40,10 +40,10 @@
     "react": ">=19"
   },
   "dependencies": {
-    "chalk": "5.6.2",
+    "chalk": "6.0.1",
     "cli-highlight": "2.1.11",
-    "slice-ansi": "9.0.0",
-    "string-width": "8.2.2",
+    "slice-ansi": "10.0.1",
+    "string-width": "9.0.0",
     "wrap-ansi": "10.0.2"
   },
   "devDependencies": {
@@ -53,7 +53,7 @@
     "ink-testing-library": "4.0.0",
     "react": "19.3.1",
     "tsup": "9.0.0",
-    "typescript": "5.9.3",
+    "typescript": "7.0.2",
     "vitest": "5.1.2"
   }
 }
