@@ -44,16 +44,16 @@
     "cli-highlight": "2.1.11",
     "slice-ansi": "9.0.0",
     "string-width": "8.2.2",
-    "wrap-ansi": "10.0.0"
+    "wrap-ansi": "10.0.2"
   },
   "devDependencies": {
-    "@types/node": "26.6.5",
-    "@types/react": "19.3.0",
+    "@types/node": "26.6.11",
+    "@types/react": "19.3.3",
     "ink": "8.0.0",
     "ink-testing-library": "4.0.0",
     "react": "19.3.1",
     "tsup": "9.0.0",
     "typescript": "5.9.3",
-    "vitest": "5.0.5"
+    "vitest": "5.1.2"
   }
 }
