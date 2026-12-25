@@ -44,7 +44,7 @@
     "cli-highlight": "2.1.11",
     "slice-ansi": "10.0.1",
     "string-width": "9.0.0",
-    "wrap-ansi": "10.0.2"
+    "wrap-ansi": "11.0.0"
   },
   "devDependencies": {
     "@types/node": "26.6.12",
